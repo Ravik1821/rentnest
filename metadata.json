@@ -1,0 +1,6 @@
+{
+  "name": "RentNest",
+  "description": "A simple, modern house and property rental website for customers, property owners, and admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
